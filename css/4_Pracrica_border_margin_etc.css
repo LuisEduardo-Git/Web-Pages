@@ -1,0 +1,30 @@
+body {
+    color: darkgreen;
+    font-family: Asimovian,Chiron GoRound T, sans-serif;
+}
+
+.contenedor {
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    border: 5px solid black;
+    border-radius: 10px;
+
+}
+
+.contenedor h1 {
+    text-align: center;
+    margin: 10px;
+}
+
+.contenedor .Nombre , .contenedor .Edad{
+    text-align: left;
+    padding: 10px;
+}
+
+.contenedor .Boton {
+    text-align: center;
+    padding: 15px;
+ }
+
+

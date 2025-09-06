@@ -1,0 +1,18 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+p{
+    font-family: "Roboto Light", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 20;
+}
+p{
+    letter-spacing: 20px;
+    word-spacing: 5px;
+}
+p{
+    text-align: center;
+}

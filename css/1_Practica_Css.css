@@ -1,0 +1,25 @@
+p{
+    color: dodgerblue;
+}
+.uno{
+    color: dodgerblue;
+}
+.dos{
+    color: aqua;
+}
+#prueba_id{
+    color:purple;
+}
+.contenedor{
+    color:black;
+}
+.pDos{
+    color: aquamarine;
+}
+/* COMENTARIO */
+
+/*
+{class} {
+    color:purple;
+        }
+*/

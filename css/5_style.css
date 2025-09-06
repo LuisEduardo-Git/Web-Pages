@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+h1 {
+    margin-top: 20px;
+    text-align: center;
+}
+form{
+    width: 40%;
+    padding: 50px;
+    margin: 0 auto;
+
+}
+.nombre, .edad{
+    margin-bottom: 20px;
+}
+.enviar{
+    display: block;
+    margin: 0 auto;
+}
+button{
+    display: block;
+    margin: 0 auto;
+}
+input{
+    width: 100%;
+    padding: 10px;
+
+}

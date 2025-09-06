@@ -1,0 +1,17 @@
+.div1 {
+    box-sizing: content-box; /* POR DEFAULT */
+    display: block; /* POR DEFAULT */
+    background: blueviolet;
+    width: 200px;
+    height: 150px;
+    padding: 20px;
+}
+
+.div2 {
+    box-sizing: border-box;  /* ES MEJOR UTILIZAR ESTA */
+    display: block;  /* POR DEFAULT */
+    background: red;
+    width: 200px;
+    height: 150px;
+    padding: 20px;
+}

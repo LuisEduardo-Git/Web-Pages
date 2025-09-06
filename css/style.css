@@ -1,0 +1,14 @@
+h1{
+    background: black;
+    color: white;
+}
+body{
+    font-family: system-ui ;
+}
+
+a{
+    color:red;
+}
+ul, ol{
+    color:blue;
+}

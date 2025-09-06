@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+/*
+https://flexboxfroggy.com/#es
+    */
+
+.contenedor{
+    display: flex;
+    width: 400px;
+    height: 400px;
+    background: black;
+    justify-content: flex-end;
+    justify-content: center;
+    justify-content: space-around;
+    justify-content: space-evenly;
+}
+.rana{
+    width: 100px;
+    height: 100px;
+    background: red;
+
+}
+.rana2{
+    display: flex;
+    width: 100px;
+    height: 100px;
+    background: blue;
+}
+.rana3{
+    width: 100px;
+    height: 100px;
+    background: burlywood;
+}

@@ -1,0 +1,335 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+/*
+justify-content: la cual alinea elementos horizontalmente
+
+flex-start: Alinea elementos al lado izquierdo del contenedor.
+flex-end: Alinea elementos al lado derecho del contenedor.
+center: Alinea elementos en el centro del contenedor.
+space-between: Muestra elementos con la misma distancia entre ellos.
+space-around: Muestra elementos con la misma separación alrededor de ellos.
+*/
+.contenedor_1 {
+    display: flex;
+    width: 300px;
+    height: 300px;
+    background: burlywood;
+    border: 3px solid black;
+    margin: 20px;
+    justify-content: flex-end;
+}
+
+.rana_1 {
+    width: 50px;
+    height: 50px;
+    background: dodgerblue;
+}
+
+.contenedor_2 {
+    display: flex;
+    width: 300px;
+    height: 300px;
+    background: burlywood;
+    border: 3px solid black;
+    margin: 20px;
+    justify-content: center;
+}
+
+.rana_2-1 {
+    width: 50px;
+    height: 50px;
+    background: dodgerblue;
+}
+
+.rana_2-2 {
+    width: 50px;
+    height: 50px;
+    background: blueviolet;
+}
+
+.contenedor_3 {
+    display: flex;
+    width: 300px;
+    height: 300px;
+    background: burlywood;
+    border: 3px solid black;
+    margin: 20px;
+    justify-content: space-around;
+}
+
+.rana_3-1 {
+    width: 50px;
+    height: 50px;
+    background: dodgerblue;
+}
+
+.rana_3-2 {
+    width: 50px;
+    height: 50px;
+    background: blueviolet;
+}
+
+.rana_3-3 {
+    width: 50px;
+    height: 50px;
+    background: green;
+}
+
+.contenedor_4 {
+    display: flex;
+    width: 300px;
+    height: 300px;
+    background: burlywood;
+    border: 3px solid black;
+    margin: 20px;
+    justify-content: space-between;
+}
+
+.rana_4-1 {
+    width: 50px;
+    height: 50px;
+    background: dodgerblue;
+}
+
+.rana_4-2 {
+    width: 50px;
+    height: 50px;
+    background: blueviolet;
+}
+
+.rana_4-3 {
+    width: 50px;
+    height: 50px;
+    background: green;
+}
+
+/*
+align-items: alinea elementos verticalmente.
+
+flex-start: Alinea elementos a la parte superior del contenedor.
+flex-end: Alinea elementos a la parte inferior del contenedor.
+center: Alinea elementos en el centro (verticalmente hablando) del contenedor.
+baseline: Muestra elementos en la línea base del contenedor
+stretch: Elementos se estiran para ajustarse al contenedor.
+*/
+.contenedor_5 {
+    display: flex;
+    width: 300px;
+    height: 300px;
+    background: burlywood;
+    border: 3px solid black;
+    margin: 20px;
+    align-items: flex-end;
+}
+
+.rana_5-1 {
+    width: 50px;
+    height: 50px;
+    background: dodgerblue;
+}
+
+.rana_5-2 {
+    width: 50px;
+    height: 50px;
+    background: blueviolet;
+}
+
+.rana_5-3 {
+    width: 50px;
+    height: 50px;
+    background: green;
+}
+
+.contenedor_6 {
+    display: flex;
+    width: 300px;
+    height: 300px;
+    background: burlywood;
+    border: 3px solid black;
+    margin: 20px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.rana_6-1 {
+    width: 50px;
+    height: 50px;
+    background: dodgerblue;
+}
+
+.contenedor_7 {
+    display: flex;
+    width: 300px;
+    height: 300px;
+    background: burlywood;
+    border: 3px solid black;
+    margin: 20px;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+
+.rana_7-1 {
+    width: 50px;
+    height: 50px;
+    background: dodgerblue;
+}
+
+.rana_7-2 {
+    width: 50px;
+    height: 50px;
+    background: blueviolet;
+}
+
+.rana_7-3 {
+    width: 50px;
+    height: 50px;
+    background: green;
+}
+
+/*
+flex-direction: define la dirección de los elementos en el contenedor.
+
+row: Elementos son colocados en la misma dirección del texto.
+row-reverse: Elementos son colocados en la dirección opuesta al texto.
+column: Elementos se colocan de arriba hacia abajo.
+column-reverse: Elementos se colocan de abajo hacia arriba.
+
+*/
+.contenedor_8 {
+    display: flex;
+    width: 300px;
+    height: 300px;
+    background: burlywood;
+    border: 3px solid black;
+    margin: 20px;
+    flex-direction: row-reverse;
+}
+
+.rana_8-1 {
+    width: 50px;
+    height: 50px;
+    background: dodgerblue;
+}
+
+.rana_8-2 {
+    width: 50px;
+    height: 50px;
+    background: blueviolet;
+}
+
+.rana_8-3 {
+    width: 50px;
+    height: 50px;
+    background: green;
+}
+
+.contenedor_9 {
+    display: flex;
+    width: 300px;
+    height: 300px;
+    background: burlywood;
+    border: 3px solid black;
+    margin: 20px;
+    flex-direction: column;
+}
+
+.rana_9-1 {
+    width: 50px;
+    height: 50px;
+    background: dodgerblue;
+}
+
+.rana_9-2 {
+    width: 50px;
+    height: 50px;
+    background: blueviolet;
+}
+
+.rana_9-3 {
+    width: 50px;
+    height: 50px;
+    background: green;
+}
+
+.contenedor_10 {
+    display: flex;
+    width: 300px;
+    height: 300px;
+    background: burlywood;
+    border: 3px solid black;
+    margin: 20px;
+    justify-content: flex-end;
+    flex-direction: row-reverse;
+}
+
+.rana_10-1 {
+    width: 50px;
+    height: 50px;
+    background: dodgerblue;
+}
+
+.rana_10-2 {
+    width: 50px;
+    height: 50px;
+    background: blueviolet;
+}
+
+.rana_10-3 {
+    width: 50px;
+    height: 50px;
+    background: green;
+}
+
+.contenedor_24 {
+    display: flex;
+    width: 300px;
+    height: 300px;
+    background: burlywood;
+    border: 3px solid black;
+    margin: 20px;
+    flex-direction: column-reverse;
+    flex-wrap: wrap-reverse;
+    justify-content: center;
+    align-content: space-between;
+
+
+}
+.rana_24-1 {
+    width: 50px;
+    height: 50px;
+    background: dodgerblue;
+}
+.rana_24-2 {
+    width: 50px;
+    height: 50px;
+    background: green;
+}
+.rana_24-3 {
+    width: 50px;
+    height: 50px;
+    background: green;
+}
+.rana_24-4 {
+    width: 50px;
+    height: 50px;
+    background: green;
+}
+.rana_24-5 {
+    width: 50px;
+    height: 50px;
+    background: green;
+}
+.rana_24-6 {
+    width: 50px;
+    height: 50px;
+    background: yellow;
+}
+.rana_24-7 {
+    width: 50px;
+    height: 50px;
+    background: yellow;
+}
+
